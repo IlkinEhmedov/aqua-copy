@@ -1,0 +1,133 @@
+.progress {
+    display: flex;
+    align-items: flex-end; // better for bar animation
+    justify-content: center;
+    gap: 8px;
+    position: absolute;
+    bottom: 30px;
+
+    span {
+        width: 10px;
+        height: 12px;
+        border-radius: 999px;
+        background: linear-gradient(180deg, #ff385c, #8c00fe);
+        box-shadow: 0 0 8px rgba(255, 56, 60, 0.4);
+        animation: progress 0.9s ease-in-out infinite alternate;
+
+        &:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+
+        &:nth-child(3) {
+            animation-delay: 0.4s;
+        }
+    }
+}
+
+@keyframes progress {
+    0% {
+        height: 10px;
+        opacity: 0.6;
+        filter: blur(0.2px);
+        background: linear-gradient(180deg, #222222, #444);
+        box-shadow: none;
+    }
+
+    100% {
+        height: 40px;
+        opacity: 1;
+        filter: blur(0);
+        background: linear-gradient(180deg,
+                #ff385c 0%,
+                #fe0066 50%,
+                #8c00fe 100%);
+    }
+}
+
+.modal_header {
+    padding-bottom: 14px;
+    border-bottom: 1px solid #2222221A;
+
+    p {
+        color: var(--black);
+        font-weight: 500;
+        font-size: 22px;
+    }
+
+    span {
+        color: var(--gray);
+        font-weight: 400;
+        font-size: 15px;
+    }
+}
+
+.modal_body {
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    input,
+    li,
+    label {
+        font-family: var(--flex);
+        font-weight: 400;
+        font-size: 15px;
+    }
+
+    .file {
+        background: #F7F7F7;
+        border: 1px solid #ECECEC;
+        padding: 10px;
+        border-radius: 16px;
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        label {
+            cursor: pointer;
+            color: var(--primary);
+            padding: 6px 8px;
+            border-radius: 12px;
+            background-color: var(--white);
+        }
+
+        .left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+
+            .view {
+                padding: 8px;
+                border-radius: 12px;
+                background-color: white;
+                color: #2C58A8;
+                font-family: var(--flex);
+                font-weight: 500;
+                font-size: 14px;
+            }
+
+        }
+    }
+
+    .icon {
+        width: 36px;
+        height: 36px;
+        border-radius: 10px;
+        background-color: white;
+        padding: 8px;
+        cursor: pointer;
+
+        img {
+            object-fit: contain;
+        }
+    }
+
+    span {
+        color: var(--black);
+        font-family: var(--flex);
+        font-weight: 500;
+        font-size: 16px;
+    }
+}

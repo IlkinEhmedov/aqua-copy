@@ -1,0 +1,295 @@
+.settingsPage {
+  padding: 20px;
+  min-height: 100%;
+
+  .pageNote {
+    font-family: var(--flex);
+    font-size: 14px;
+    font-weight: 400;
+    color: #22222280;
+    margin-bottom: 14px;
+  }
+
+  .section {
+    background: #f7f7f7;
+    border: 1px solid #ececec;
+    border-radius: 20px;
+    padding: 14px 16px;
+    margin-bottom: 12px;
+
+    h4 {
+      margin: 0 0 12px;
+      font-family: var(--flex);
+      color: #22222280;
+      font-weight: 500;
+      font-size: 15px;
+    }
+  }
+
+  .devicesTable {
+    background: #fff;
+    border-radius: 16px;
+    padding-top: 10px;
+    padding-right: 14px;
+    padding-left: 14px;
+  }
+
+  .deviceRow {
+    display: grid;
+    grid-template-columns: 2.1fr 1.4fr 1.2fr 1.2fr 0.9fr;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 16px;
+    border-bottom: 1px solid #22222214;
+
+    &:last-child {
+      border-bottom: none;
+    }
+  }
+
+  .headRow {
+    padding-top: 10px;
+    padding-bottom: 10px;
+
+    span {
+      font-family: var(--flex);
+      font-size: 12px;
+      color: #42424299;
+    }
+  }
+
+  .deviceInfo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .deviceIcon {
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border-radius: 10.2px;
+    padding: 6.8px;
+    background: #f7f7f7;
+  }
+
+  .deviceText {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .deviceName {
+    font-family: var(--flex);
+    font-weight: 400;
+    font-size: 14px;
+    color: #222;
+  }
+
+  .deviceSub {
+    font-family: var(--flex);
+    font-size: 12px;
+    color: #828282;
+  }
+
+  .cell {
+    font-family: var(--flex);
+    font-size: 14px;
+    color: #222;
+  }
+
+  .statusWrap {
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  .activeChip,
+  .deactiveChip {
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-family: var(--flex);
+    font-size: 13px;
+    font-weight: 400;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .activeChip {
+    background: #35a83933;
+    color: #43a047;
+  }
+
+  .deactiveChip {
+    background: #f7f7f7;
+    color: #828282;
+  }
+
+  .currencyHead {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
+
+    h4 {
+      margin: 0;
+    }
+
+    p {
+      margin: 0;
+      font-family: var(--flex);
+      font-size: 13px;
+      color: #9b9b9b;
+    }
+  }
+
+  .currencyControl {
+    width: 100%;
+  }
+
+  .currencySelect {
+    :global(.MuiOutlinedInput-root) {
+      min-height: 48px;
+      border-radius: 16px;
+      background: #ffffff;
+      font-family: var(--flex);
+      padding-right: 14px;
+    }
+
+    :global(.MuiOutlinedInput-notchedOutline) {
+      border: 1px solid transparent;
+    }
+
+    :global(.MuiSelect-select) {
+      padding: 14px 16px !important;
+      display: flex;
+      align-items: center;
+    }
+
+    :global(.MuiSelect-icon) {
+      color: #22222280;
+      right: 16px;
+    }
+
+    :global(.MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline) {
+      border-color: #e0e0e0;
+    }
+
+    :global(.MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline) {
+      border-color: #d6d6d6;
+      border-width: 1px;
+    }
+  }
+
+  .currencyValue {
+    width: 100%;
+    display: flex;
+    align-items: center;
+  }
+
+  .currencyLeft {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .flag {
+    width: 30px;
+    height: 30px;
+    border-radius: 4px;
+    object-fit: contain;
+    flex-shrink: 0;
+
+    img {
+      width: 30px;
+    }
+  }
+
+  .info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .title {
+    font-family: var(--flex);
+    font-size: 14px;
+    font-weight: 400;
+    color: #2b2b2b;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+  }
+
+  .badge {
+    height: 24px;
+    background: #f7f7f7;
+    border: 1px solid #22222214;
+    font-family: var(--flex);
+    font-size: 14px;
+    font-weight: 400;
+    color: #222;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    padding: 4px 6px;
+    flex-shrink: 0;
+  }
+
+}
+
+
+.menuItemInfo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--flex);
+}
+
+.menuBadge {
+  border: 1px solid #22222214;
+  border-radius: 6px;
+  padding: 4px 6px;
+  font-size: 12px;
+  line-height: 1;
+  background: #f7f7f7;
+  border: 1px solid #22222214;
+}
+
+.menuItemContent {
+  display: flex !important;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--flex);
+}
+
+.currencySelect {
+  :global(.MuiOutlinedInput-root) {
+    min-height: 48px;
+    border-radius: 16px;
+    background: #ffffff; // ✅ BG burdan dəyişir
+  }
+
+  :global(.MuiOutlinedInput-notchedOutline) {
+    border: 1px solid #ECECEC; // ✅ default border
+  }
+
+  // hover
+  :global(.MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline) {
+    border-color: #DADADA;
+  }
+
+  // focus
+  :global(.MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline) {
+    border-color: #222; // istədiyin rəng
+    border-width: 1px;
+  }
+}

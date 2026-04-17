@@ -1,0 +1,91 @@
+.projectCard {
+    padding: 14px;
+    border-radius: 20px;
+    background: #F7F7F7;
+    border: 1px solid #ECECEC;
+    margin: 16px 0;
+
+    .left {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+
+        .image {
+            position: relative;
+            overflow: hidden;
+            height: 170px;
+            width: 100%;
+            border-radius: 14px;
+
+            .type {
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                z-index: 2;
+                padding: 4px 8px;
+                color: white;
+                font-family: var(--flex);
+                font-weight: 500;
+                font-size: 13px;
+                border-top-right-radius: 10px;
+                background-color: var(--primary);
+            }
+        }
+
+        .seeDetails {
+            font-family: var(--flex);
+            font-weight: 400;
+            font-size: 13px;
+            color: var(--black);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background-color: white;
+            width: 100%;
+            padding: 6px 0;
+            border-radius: 12px;
+
+            svg {
+                fill: var(--black);
+            }
+
+        }
+    }
+
+    .right {
+        padding: 4px 14px;
+        background: #FCFCFC;
+        border: 1px solid #22222214;
+        border-radius: 14px;
+
+        .detail {
+            padding: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            &:not(:last-child) {
+                border-bottom: 1px solid #2222220F
+            }
+
+            span {
+                font-family: var(--flex);
+                font-weight: 400;
+                font-size: 15px;
+
+                &:first-child {
+                    color: var(--gray);
+                }
+
+                &:last-child {
+                    color: var(--black);
+                    max-width: 80%;
+                    overflow: hidden;
+                    text-overflow: ellipsis;
+                    white-space: nowrap;
+                }
+            }
+        }
+    }
+}

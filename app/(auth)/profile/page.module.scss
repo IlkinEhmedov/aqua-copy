@@ -1,0 +1,205 @@
+body {
+    background-color: #fff;
+}
+
+.loginArea {
+    padding: 20px;
+}
+
+.formArea {
+    height: 100%;
+    margin: 0 auto;
+    background: #f7f7f7;
+    border-radius: 20px;
+    padding: 20px 60px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.title {
+    font-size: 28px !important;
+    font-weight: 600 !important;
+    color: #222;
+    margin-bottom: 8px !important;
+    font-family: var(--flex) !important;
+}
+
+.subtitle {
+    font-size: 14px !important;
+    color: #22222280;
+    width: 50%;
+    margin: 0 auto 16px !important;
+    font-family: var(--flex) !important;
+    font-weight: 400;
+}
+
+.formGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 0 auto;
+    margin-bottom: 12px;
+    width: 80%;
+
+    .input,
+    .select {
+        :global(.MuiOutlinedInput-root) {
+            padding: 14px 0;
+            border-radius: 12px;
+            background: #fff;
+            font-family: var(--flex);
+            font-size: 15px;
+
+            fieldset {
+                border: none;
+            }
+
+            input {
+                padding: 0 14px;
+            }
+        }
+    }
+}
+
+.select {
+    :global(.MuiSelect-select) {
+        display: flex;
+        align-items: center;
+        min-height: 44px;
+        padding: 0 14px !important;
+        font-size: 13px;
+        color: #222;
+    }
+}
+
+.placeholder {
+    color: #22222280;
+}
+
+
+
+.cardBox {
+    background: #fff;
+    border-radius: 12px;
+    padding: 12px;
+    text-align: left;
+    width: 80%;
+    margin: 0 auto;
+    margin-bottom: 12px;
+}
+.cardTitle {
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    color: #2a2a2a;
+    margin-bottom: 8px !important;
+    padding-bottom: 8px !important;
+    font-family: var(--flex) !important;
+    border-bottom: 1px solid #22222214;
+}
+
+.cardBox:last-of-type .cardTitle {
+    border: none !important;
+    padding-bottom: 0 !important;
+}
+
+.cardSubtitle {
+    padding-bottom: 6px !important;
+    font-size: 12px !important;
+    margin-bottom: 10px !important;
+    font-family: var(--flex) !important;
+    color: #22222280 !important;
+    font-weight: 400 !important;
+    border-bottom: 1px solid #22222214;
+}
+
+
+.optionRow {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+.optionItem {
+    border: 1px solid #f7f7f7;
+    border-radius: 8px;
+    background: #f7f7f7;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 16px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.activeOption {
+    background: #005BFE14;
+    border-color: #005BFE1A;
+}
+
+.optionText {
+    font-size: 14px;
+    color: #222222E5;
+    font-family: var(--flex);
+}
+
+.activeOption .optionText {
+    color: #005bfe;
+    font-weight: 500;
+}
+
+.checkboxGrid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.checkItem {
+    padding: 8px !important;
+    border-radius: 8px;
+    background: #fafafa;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 10px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.activeCheck {
+    background: #005BFE14;
+}
+
+.checkText {
+    color: #222222B2;
+    font-family: var(--flex);
+    font-weight: 400;
+    font-size: 13px;
+    margin-right: 10px;
+}
+
+.activeCheck .checkText {
+    color: #005bfe;
+}
+
+.continueBtn {
+    width: 80%;
+    margin: 0 auto !important;
+    margin-top: 8px !important;
+    padding: 11px !important;
+    text-transform: none !important;
+    border-radius: 12px !important;
+    background-color: #005bfe !important;
+    font-family: var(--flex) !important;
+    font-weight: 500 !important;
+    font-size: 15px !important;
+    box-shadow: none !important;
+}
+
+.continueBtn:disabled {
+    background: #cfd8e3 !important;
+    color: #fff !important;
+}

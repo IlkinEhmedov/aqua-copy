@@ -1,0 +1,105 @@
+.top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    .summary {
+        color: var(--gray);
+        font-family: var(--flex);
+        font-weight: 400;
+        font-size: 14px;
+    }
+
+    .add {
+        text-transform: capitalize;
+        color: var(--primary);
+        font-family: var(--flex);
+        font-size: 14px;
+        font-weight: 400;
+        padding: 10px 12p;
+        background-color: #005BFE14;
+        border-radius: 16px;
+        display: flex;
+        gap: 5px;
+
+        .icon {
+            width: 18px;
+            height: 18px;
+        }
+    }
+}
+
+.documents {
+    padding: 15px 0;
+
+    .document {
+        background: #F7F7F7;
+        border: 1px solid #ECECEC;
+        padding: 10px;
+        border-radius: 16px;
+
+        .link {
+
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin: 0;
+
+            .left {
+                display: flex;
+                align-items: center;
+                gap: 12px;
+
+                .view {
+                    padding: 8px;
+                    border-radius: 12px;
+                    background-color: white;
+                    color: #2C58A8;
+                    font-family: var(--flex);
+                    font-weight: 500;
+                    font-size: 14px;
+                }
+
+                .type {
+                    font-family: var(--flex);
+                    font-weight: 500;
+                    font-size: 14px;
+                    padding: 4px 10px;
+                    background: #2222220A;
+                    border: 1px solid #2222220F;
+                    color: var(--gray);
+                    border-radius: 35px;
+                }
+
+                .date {
+                    font-family: var(--flex);
+                    font-weight: 400;
+                    color: var(--gray);
+                    font-size: 14px;
+                }
+
+            }
+        }
+
+        .icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+            background-color: white;
+            padding: 8px;
+            cursor: pointer;
+
+            img {
+                object-fit: contain;
+            }
+        }
+
+        span {
+            color: var(--black);
+            font-family: var(--flex);
+            font-weight: 500;
+            font-size: 16px;
+
+        }
+    }
+}

@@ -1,0 +1,246 @@
+.content {
+    border-radius: 24px;
+    padding: 12px 24px;
+    background-color: var(--white);
+}
+
+.dashboard {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+
+    .top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        .summary {
+            color: var(--gray);
+            font-family: var(--flex);
+            font-weight: 400;
+            font-size: 14px;
+        }
+
+        .right {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+
+            .button {
+                padding: 6px 12px;
+                background-color: #f4f4f4;
+                color: var(--gray);
+                font-weight: 500;
+                font-size: 14px;
+                font-family: var(--flex);
+                text-transform: capitalize;
+                border-radius: 10px;
+
+                cursor: pointer;
+
+                .icon {
+                    width: 24px;
+                    height: 24px;
+                }
+
+                &.active {
+                    color: var(--primary);
+                }
+            }
+
+        }
+    }
+
+    .statistics {
+        padding: 8px;
+        background-color: var(--bg);
+        border-radius: 20px;
+
+        .statistic {
+            border: 1px solid #22222214;
+            position: relative;
+            background-color: var(--white);
+            height: 152px;
+            border-radius: 18px;
+
+            .name,
+            .count,
+            .icon {
+                position: absolute;
+            }
+
+            .name {
+                top: 20px;
+                left: 20px;
+                font-family: var(--flex);
+                font-size: 16px;
+                font-weight: 400;
+                color: #222222E5;
+            }
+
+            .count {
+                bottom: 20px;
+                left: 20px;
+                font-size: 38px;
+                line-height: 38px;
+                font-family: var(--flex);
+                font-weight: 500;
+                color: var(--black);
+
+                span {
+                    color: var(--gray);
+                    font-size: 15px;
+                    line-height: 15px;
+                    font-weight: 400;
+                }
+            }
+
+            .icon {
+                top: 20px;
+                right: 20px;
+                width: 44px;
+                height: 44px;
+                border-radius: 16px;
+                padding: 10px;
+                background: #005BFE0F;
+            }
+        }
+    }
+
+    .graphContainer {
+        background-color: var(--bg);
+        border-radius: 20px;
+        padding: 8px;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+
+        .title {
+            font-family: var(--flex);
+            font-weight: 500;
+            font-size: 15px;
+            color: var(--black);
+            padding-left: 10px;
+        }
+
+        .total {
+            padding: 10px;
+            border: 1px solid #22222214;
+            background-color: var(--white);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            .left {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+
+                .icon {
+                    width: 44px;
+                    height: 44px;
+                    padding: 9px;
+                    border-radius: 13px;
+                    background-color: #005BFE0F;
+                }
+
+                span {
+                    color: #222222E5;
+                    font-family: var(--flex);
+                    font-weight: 400;
+                    font-size: 16px;
+                }
+            }
+
+            .right {
+                font-family: var(--flex);
+                color: var(--black);
+                font-size: 26px;
+                line-height: 26px;
+                font-weight: 500;
+
+                span {
+                    color: var(--gray);
+                    line-height: 16px;
+                    font-size: 16px;
+                    font-weight: 400;
+                }
+            }
+        }
+
+        .graph {
+            padding: 10px;
+            border: 1px solid #22222214;
+            background-color: var(--white);
+            border-radius: 16px;
+        }
+
+        .countries {
+            padding: 16px;
+            border: 1px solid #22222214;
+            background-color: var(--white);
+            border-radius: 16px;
+
+            .row {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                padding: 9px 0;
+
+                .left {
+                    display: flex;
+                    align-items: center;
+                    gap: 10px;
+
+                    .number {
+                        background-color: var(--bg);
+                        color: var(--black);
+                        padding: 8px 10px;
+                        border-radius: 8px;
+                        font-family: var(--flex);
+                        font-weight: 400;
+                    }
+
+                    .flag {
+                        width: 30px;
+                        height: 20px;
+                        display: flex;
+                        border-radius: 3px;
+                        overflow: hidden;
+                        align-items: center;
+
+                        img {
+                            object-fit: cover;
+                        }
+                    }
+
+                    .name {
+                        font-family: var(--flex);
+                        font-weight: 400;
+                        font-size: 14px;
+                        color: var(--black);
+                    }
+                }
+
+                .right {
+                    padding: 3px 8px;
+                    background-color: var(--bg);
+                    border: 1px solid #2000000D;
+                    color: var(--black);
+                    font-weight: 400;
+                    font-size: 18px;
+                    font-family: var(--flex);
+                    line-height: 18px;
+                    border-radius: 8px;
+
+                    span {
+                        color: var(--gray);
+                        font-size: 14px;
+                        line-height: 14px;
+                    }
+                }
+            }
+        }
+    }
+}

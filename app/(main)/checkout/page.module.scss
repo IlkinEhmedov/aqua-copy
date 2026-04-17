@@ -1,0 +1,247 @@
+.wrapper {
+    background: #FFFFFF;
+    border-radius: 24px;
+    padding: 20px 24px;
+    margin: 20px auto;
+}
+
+.pageTitle {
+    margin-bottom: 14px;
+    color: #222;
+    font-family: var(--flex) !important;
+    font-size: 32px !important;
+    font-weight: 500 !important;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 280px;
+    gap: 16px;
+    align-items: start;
+}
+
+.left {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sectionCard {
+    padding: 10px;
+    background: #f2f2f2;
+    border-radius: 18px;
+}
+
+.sectionLabel {
+    display: inline-flex;
+    margin-bottom: 10px !important;
+    background: #ffffff;
+    color: #222;
+    font-family: var(--flex) !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    border: 1px solid #22222214;
+    border-radius: 10px;
+    padding: 6px 8px;
+}
+
+.planCard {
+    padding: 12px;
+    border: 1px solid #005bfe99;
+    border-radius: 14px;
+    background: #fff;
+}
+
+.planHeader {
+    padding-bottom: 10px;
+    border-bottom: 1px dashed #005bfe66;
+}
+
+.planIcon {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.planTitle {
+    color: #005bfe;
+    font-family: var(--flex) !important;
+    font-size: 20px !important;
+    font-weight: 600 !important;
+    line-height: 1;
+}
+
+.planPrice {
+    padding: 5px 10px;
+    border-radius: 12px;
+    background: #eef4ff;
+    color: #005bfe;
+    font-family: var(--flex);
+    font-size: 14px;
+    font-weight: 600;
+    box-shadow: 0 0 0 4px rgba(0, 91, 254, 0.04);
+}
+
+.featureList {
+    margin: 12px 0 0;
+    padding-left: 18px;
+
+    li {
+        margin-bottom: 4px;
+        color: #005bfe;
+        font-family: var(--flex);
+        font-size: 13px;
+        font-weight: 400;
+        list-style: disc;
+    }
+}
+
+.summaryCard {
+    padding: 8px;
+    border-radius: 18px;
+    background: #f2f2f2;
+}
+
+.summaryBox {
+    margin-bottom: 10px;
+    padding: 12px;
+    border-radius: 14px;
+    background: #fff;
+}
+
+.summaryRow:last-of-type {
+    border-radius: 14px;
+    padding: 12px;
+    background: #F7F7F7;
+}
+
+.summaryRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    &:not(:last-child) {
+        margin-bottom: 16px;
+    }
+}
+
+.summaryLabel {
+    color: #222;
+    font-family: var(--flex) !important;
+    font-size: 18px !important;
+    font-weight: 500 !important;
+}
+
+.summaryRow:last-child .summaryLabel {
+    font-weight: 400 !important;
+    font-size: 14px !important;
+    color: #22222299 !important;
+}
+
+.amountWrap {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.oldPrice {
+    color: #22222266;
+    font-family: var(--flex) !important;
+    font-size: 13px;
+    font-weight: 400;
+    text-decoration: line-through;
+}
+
+.currentPrice {
+    color: #222;
+    font-family: var(--flex) !important;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.saleText {
+    color: #005bfe;
+    font-family: var(--flex) !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+}
+
+.confirmBtn {
+    min-height: 40px;
+    border-radius: 14px !important;
+    box-shadow: 0px 4px 12px 0px #FFFFFF33 inset !important;
+    color: #fff !important;
+    font-family: var(--flex) !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    text-transform: uppercase !important;
+    background: #1A7EFF !important;
+    padding: 10px 16px;
+
+    .MuiButton-endIcon {
+        margin-left: 6px;
+    }
+}
+
+.methodItem {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    min-height: 34px;
+    padding: 10px 14px;
+    cursor: pointer;
+    transition: 0.2s ease;
+    border-radius: 12px;
+    background: #fff;
+    border: 1px solid transparent;
+}
+
+.methodItemActive {
+    border-color: #005BFE1A;
+    background: #EDF3FF;
+
+    .methodName {
+        color: #005BFE !important;
+    }
+}
+
+
+
+.methodIcon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 18px;
+    height: 18px;
+    color: #111;
+    flex-shrink: 0;
+}
+
+.methodSvg {
+    width: 16px;
+    height: 16px;
+    object-fit: contain;
+}
+
+.methodName {
+    color: #222;
+    font-family: var(--flex) !important;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+.radio {
+    width: 14px;
+    height: 14px;
+    border: 1px solid #dfdfdf;
+    border-radius: 50%;
+    background: #fff;
+    flex-shrink: 0;
+}
+
+.radioActive {
+    border: 4px solid #005BFE;
+}
+

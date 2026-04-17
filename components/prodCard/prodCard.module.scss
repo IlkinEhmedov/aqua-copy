@@ -1,0 +1,124 @@
+.prodCard {
+
+    &:hover {
+        .prodImg {
+            transform: scale(1.1);
+        }
+    }
+
+    .img {
+        height: 220px;
+        position: relative;
+        border-radius: 16px;
+        background-color: #F2F2F2;
+        overflow: hidden;
+
+        .prodImg {
+            position: absolute;
+            z-index: 1;
+            top: 0;
+            left: 0;
+            transition: all .8s ease;
+        }
+
+        .vip {
+            position: absolute;
+            z-index: 2;
+            top: 10px;
+            left: 0;
+            width: 84px;
+
+            img {
+                object-fit: contain;
+            }
+        }
+
+        .heart {
+            width: 36px;
+            height: 36px;
+            border-radius: 12px;
+            padding: 7px;
+            position: absolute;
+            z-index: 2;
+            top: 10px;
+            right: 10px;
+            background-color: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+        }
+
+        .type {
+            border-radius: 35px;
+            padding: 5px;
+            background-color: var(--white);
+            position: absolute;
+            z-index: 2;
+            bottom: 10px;
+            left: 10px;
+
+            span {
+                color: var(--primary);
+                font-family: var(--flex);
+                font-weight: 400;
+                font-size: 14px;
+
+            }
+        }
+    }
+
+    .body {
+        display: flex;
+        flex-direction: column;
+        gap: 7px;
+        margin-top: 7px;
+
+        .price {
+            font-family: var(--flex);
+            font-weight: 500;
+            font-size: 20px;
+            color: var(--black);
+        }
+
+        h3 {
+            font-family: var(--flex);
+            font-weight: 400;
+            font-size: 16px;
+            color: var(--black);
+        }
+
+        .icon {
+            width: 12px;
+        }
+
+        .rate {
+            font-family: var(--flex);
+            font-weight: 500;
+            color: #F09C00;
+        }
+
+        .comment {
+            color: var(--gray);
+            font-family: var(--flex);
+            font-weight: 400;
+        }
+
+        .commentIcon {
+            display: block;
+            margin-left: 5px;
+        }
+
+        hr {
+            border-color: #2222221F;
+        }
+
+        .date {
+            color: var(--gray);
+            font-family: var(--flex);
+            font-weight: 400;
+            font-size: 12px;
+        }
+
+    }
+}

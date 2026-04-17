@@ -1,0 +1,309 @@
+.portfolioPage {
+    border-radius: 24px;
+    padding: 16px;
+    min-height: 100%;
+
+    .head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 10px;
+        gap: 12px;
+    }
+
+    .note {
+        margin: 0;
+        font-family: var(--flex);
+        font-size: 14px;
+        color: #22222280;
+    }
+
+    .emptyState {
+        min-height: 470px;
+        border-radius: 20px;
+        background: #f1f1f1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: 10px;
+
+        img {
+            width: 146px;
+            height: 120px;
+        }
+    }
+
+    .emptyText {
+        margin: 0;
+        font-family: var(--flex);
+        font-size: 14px;
+        color: #222222cc;
+    }
+
+    .uploadBtn,
+    .notEmpty {
+        background: #fff !important;
+        color: #005bfe !important;
+        text-transform: none !important;
+        border-radius: 16px !important;
+        padding: 10px 16px !important;
+        font-family: var(--flex) !important;
+        font-size: 14px !important;
+        font-weight: 400 !important;
+        box-shadow: none !important;
+    }
+
+    .notEmpty {
+        background: #005bfe14 !important;
+        color: #005bfe !important;
+        padding: 10px 12px !important;
+    }
+
+    .filledContent {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .sectionBlock {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .sectionLabel {
+        width: fit-content;
+        padding: 4px 8px;
+        border-radius: 9px;
+        border: 1px solid #005bfe3d;
+        background: #fff;
+        color: var(--primary);
+        text-transform: uppercase;
+        font-family: var(--flex);
+        font-size: 12px;
+    }
+
+    .gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+        gap: 16px;
+    }
+
+    .imgCard {
+        position: relative;
+        height: 180px;
+        border-radius: 20px;
+        overflow: hidden;
+        background: #f3f3f3;
+        cursor: pointer;
+
+        &:hover .overlay {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        &:hover .image {
+            transform: scale(1.05);
+        }
+    }
+
+    .image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: 0.3s ease;
+    }
+
+    .overlay {
+        position: absolute;
+        inset: 0;
+        z-index: 3;
+        background: rgba(0, 0, 0, 0.45);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+        visibility: hidden;
+        transition: 0.3s ease;
+    }
+
+    .viewBtn,
+    .delBtn {
+        padding: 8px 12px;
+        border: 1px solid #ffffff24;
+        border-radius: 12px;
+        background: #ffffff47;
+        backdrop-filter: blur(10px);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+    }
+
+    .viewBtn {
+        margin-right: 8px;
+    }
+
+    .videoList {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+    }
+
+    .videoRow {
+        background: #f7f7f7;
+        border: 1px solid #ececec;
+        border-radius: 16px;
+        padding: 10px 12px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+    }
+
+    .videoLeft {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+
+        .videoImg {
+            width: 36px;
+            height: 36px;
+            padding: 8px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #fff;
+
+            img {
+                width: 20px;
+                height: 20px;
+            }
+        }
+
+        span {
+            font-family: var(--flex);
+            font-size: 15px;
+            font-weight: 400;
+            color: #222;
+            word-break: break-word;
+        }
+    }
+
+    .buttons {
+        display: flex;
+        gap: 12px;
+    }
+
+    .savedRemove {
+        width: 34px;
+        height: 30px;
+        padding: 5px;
+        border: none;
+        border-radius: 12px;
+        background: rgba(255, 255, 255, 0.95);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+
+        img {
+            object-fit: contain;
+        }
+    }
+
+    .beforeAfterGrid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 16px;
+    }
+
+    .beforeAfterCard {
+        background: #f7f7f7;
+        border: 1px solid #ececec;
+        border-radius: 20px;
+        padding: 14px;
+    }
+
+    .cardTop {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 12px;
+        gap: 10px;
+
+        p {
+            margin: 0;
+            padding: 4px 8px;
+            border-radius: 10px;
+            background: #fff;
+            font-family: var(--flex);
+            font-size: 16px;
+            font-weight: 500;
+
+            span {
+                font-size: 16px;
+                font-weight: 400;
+            }
+        }
+
+        button {
+            border: none;
+            background: #fff;
+            border-radius: 12px;
+            padding: 6px 8px;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            color: #ff5938;
+            font-family: var(--flex);
+            font-size: 14px;
+            font-weight: 400;
+            cursor: pointer;
+        }
+    }
+
+    .baImages {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .baImageWrap {
+        position: relative;
+        height: 180px;
+        border-radius: 16px;
+        overflow: hidden;
+        background: #eee;
+    }
+
+    .mediaPreview {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+
+    .badgeTag {
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        padding: 4px 8px;
+        color: #fff;
+        font-family: var(--flex);
+        font-size: 13px;
+        font-weight: 500;
+    }
+
+    .beforeTag {
+        background: #f09c00;
+        border-top-right-radius: 12px;
+    }
+
+    .afterTag {
+        background: #43a047;
+        border-top-right-radius: 12px;
+    }
+}

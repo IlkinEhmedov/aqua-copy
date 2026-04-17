@@ -1,0 +1,103 @@
+body {
+    background-color: #fff;
+}
+
+.loginArea {
+    padding: 20px;
+}
+
+.formArea {
+    height: 100%;
+    margin: 0 auto;
+    background: #f7f7f7;
+    border-radius: 20px;
+    padding: 60px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.title {
+    font-size: 28px !important;
+    font-weight: 600 !important;
+    color: #222;
+    margin-bottom: 10px !important;
+    font-family: var(--flex) !important;
+}
+
+.subtitle {
+    font-size: 14px !important;
+    color: #22222280;
+width: 60%;    margin: 0 auto 28px !important;
+    font-family: var(--flex) !important;
+}
+
+.options {
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    gap: 12px;
+    margin-bottom: 24px;
+    width: 90%;
+}
+
+.option {
+    width: 100%;
+    min-height: 48px;
+    border: 1px solid #e7e7e7;
+    border-radius: 12px;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    padding: 0 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.option:hover {
+    border-color: #bcd3ff;
+}
+
+.active {
+    border-color: #a9c7ff;
+    background: #f4f8ff;
+}
+
+.active .radioLabel :global(.MuiFormControlLabel-label) {
+    color: #005BFE !important;
+}
+
+.radioLabel {
+    width: 100%;
+    margin: 0 !important;
+}
+
+.radioLabel :global(.MuiFormControlLabel-label) {
+    font-size: 14px;
+    font-weight: 400;
+    color: #222222E5;
+    font-family: var(--flex);
+}
+
+.continueBtn {
+    width: 90%;
+    margin: 0 auto !important;
+    padding: 12px !important;
+    text-transform: none !important;
+    border-radius: 12px !important;
+    background-color: #005bfe !important;
+    font-family: var(--flex) !important;
+    font-weight: 500 !important;
+    font-size: 16px !important;
+    box-shadow: none !important;
+}
+
+.continueBtn:hover {
+    background-color: #004ee0 !important;
+}
+
+.continueBtn:disabled {
+    background: #cfd8e3 !important;
+    color: #fff !important;
+}

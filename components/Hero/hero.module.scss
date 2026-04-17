@@ -1,0 +1,109 @@
+.hero {
+    width: 95%;
+    height: 80vh;
+    margin: auto;
+    overflow: hidden;
+    position: relative;
+
+    :global(.swiper) {
+        height: 100%;
+    }
+
+    :global(.swiper-button-prev),
+    :global(.swiper-button-next) {
+        width: 40px;
+        height: 40px;
+        background-color: var(--bg);
+        border: 1px solid #FFFFFF99;
+        border-radius: 13px;
+        background: #FFFFFF33;
+        padding: 4px 6px;
+
+        svg {
+            height: 15px;
+
+            path {
+                fill: #FFFFFF;
+            }
+
+        }
+    }
+
+    .img {
+        position: absolute;
+        top: 0;
+        width: 100%;
+        left: 0;
+        z-index: 0;
+    }
+
+
+    &::after {
+        content: "";
+        width: 100%;
+        height: 30%;
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        z-index: 5;
+        background: linear-gradient(180deg, rgba(247, 247, 247, 0) 0%, #F7F7F7 105.66%);
+    }
+
+    .content {
+        width: 55%;
+        margin: 100px auto 0 auto;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        align-items: center;
+        position: relative;
+        z-index: 2;
+
+        @media (max-height: 800px) {
+            width: 65%;
+        }
+
+        @media (max-height: 600px) {
+            width: 80%;
+        }
+
+        h1 {
+            color: #00215C;
+            font-family: var(--text);
+            font-weight: 400;
+            font-size: 56px;
+            line-height: 72px;
+        }
+
+        span {
+            color: var(--gray);
+            font-family: var(--text);
+            font-weight: 300;
+            font-size: 18px;
+        }
+
+        .actions {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+
+            .link {
+                padding: 12px 22px;
+                border-radius: 14px;
+                font-family: var(--flex);
+                font-weight: 500;
+
+                &:first-child {
+                    background: linear-gradient(90deg, #005BFE 0%, #679DFE 100%);
+                    color: var(--white);
+                }
+
+                &:last-child {
+                    background-color: var(--white);
+                    color: #00215C;
+                }
+            }
+        }
+    }
+}

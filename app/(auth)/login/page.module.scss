@@ -1,0 +1,120 @@
+
+
+.loginArea {
+    padding: 20px;
+
+    .right {
+        width: 100%;
+        height: 100%;
+        background-color: #f7f7f7;
+        border-radius: 20px;
+        padding: 60px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 20px;
+
+        .text {
+            h1 {
+                font-family: var(--flex);
+                font-weight: 600;
+                font-size: 28px;
+                text-align: center;
+                margin-bottom: 10px;
+            }
+
+            p {
+                color: #22222280;
+                font-family: var(--flex);
+                font-weight: 400;
+                font-size: 14px;
+                text-align: center;
+            }
+        }
+
+        .login {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            width: 80%;
+
+            .inputs {
+                display: flex;
+                flex-direction: column;
+                gap: 12px;
+                width: 100%;
+            }
+
+            .or {
+                width: 100%;
+                display: flex;
+                align-items: center;
+                gap: 24px;
+
+                .line {
+                    width: 35%;
+                    border: 1px solid #2222221A;
+                }
+
+                p {
+                    font-family: var(--flex);
+                    font-weight: 400;
+                    font-size: 12px;
+                    color: #2222224D;
+                }
+            }
+
+            .account {
+                display: flex;
+                align-items: center;
+                gap: 12px;
+                justify-content: center;
+
+                .icon {
+                    background: #FFFFFF;
+                    border-radius: 16px;
+                    padding: 12px 34px;
+
+                    img {
+                        width: 34px;
+                        height: 34px;
+                    }
+                }
+            }
+        }
+
+        .btn {
+            width: 80%;
+            margin: 0 auto !important;
+            margin-top: 8px !important;
+            padding: 11px !important;
+            text-transform: none !important;
+            border-radius: 12px !important;
+            background-color: #005bfe !important;
+            font-family: var(--flex) !important;
+            font-weight: 500 !important;
+            font-size: 15px !important;
+            box-shadow: none !important;
+            color: #fff !important;
+        }
+
+        .sign {
+            font-family: var(--flex);
+            color: #222222B2;
+            font-weight: 500;
+            font-size: 14px;
+
+            a {
+                color: #005BFE;
+            }
+        }
+
+        input::-ms-reveal,
+        input::-ms-clear {
+            display: none;
+        }
+    }
+}
